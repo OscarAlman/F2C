@@ -1,0 +1,7 @@
+
+    Directory: C:\Users\oscar\FortyTwoChallenge
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a---          31/12/2026    12:41              0 test.txt
+
