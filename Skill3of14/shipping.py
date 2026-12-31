@@ -23,4 +23,5 @@ express_shipping = input('would you like express shipping')
 if express_shipping == 'yes':
     price = price + 4
 
-print(price,'pounds',weight,'kg so the',plan,'shipping plan')
+#print(price,'pounds',weight,'kg so the',plan,'shipping plan')
+print(f'{price}pounds, {weight} kg so the {plan} shipping plan')

@@ -5,3 +5,5 @@ for x in range(0,7):
             print('even')
         else:
             print('odd')
+
+def count
