@@ -20,12 +20,12 @@ def userValideInput(promptString,expectedType):
             print(f" Error type expected is {expectedType} you entered {typeEnteredwas}")
             print( " Error enter again")   
     
-    
-   
-            
+       
     return userInput
 
 
-userValideInput("Enter a number float ", "float")
+if __name__ == "__main__":
+    userValideInput("Enter a number float ", "float")
+
     
       
